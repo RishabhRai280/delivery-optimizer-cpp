@@ -1,0 +1,7 @@
+# Compiled binaries
+delivery_optimizer
+*.out
+*.exe
+*.o
+*.dSYM/
+.DS_Store
